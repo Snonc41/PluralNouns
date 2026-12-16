@@ -61,7 +61,7 @@
 
 <Image id="MOON"				path="nightslogo_moon" />
 <Image id="NIGHTS"			path="nightslogo_nights" />
-<Image id="GLOW"				path="nightslogo_glow" />
+<Image id="GLOW"				path="nightslogo_moon" />
 
 <Image id="BIG_STAR"   path="sparklez" />
 
